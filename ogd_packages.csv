@@ -1,13 +1,13 @@
 package_name,title_de,maintainer,maintainer_email,issued,modified,license,keywords_de
-baumkronenbedeckung-in-siedlungsarealen-der-gemeinden,Baumkronenbedeckung in Siedlungsarealen der Gemeinden,data@bafu.admin.ch,data@bafu.admin.ch,2026-11-17T00:00:00,2026-12-08T00:00:00,,"anpassung-an-die-zunehmende-hitzebelastung,baumkronenbedeckung,gemeinden,gesundheitsschutz,indikator,klima,lidar,siedlungsraum,stadtbaume,umweltmonitoring"
-infotracer-gewasser-tracer-daten,InfoTracer – Gewässer-Tracer-Daten,info@bafu.admin.ch,info@bafu.admin.ch,2026-06-23T00:00:00,2026-12-08T00:00:00,,"gewasserschutz,tracer,wasserqualitat"
-larmbelastung-strassen-und-eisenbahnverkehr-sonbase-2021,Lärmbelastung Strassen- und Eisenbahnverkehr (sonBASE 2021),noise@bafu.admin.ch,noise@bafu.admin.ch,2026-11-27T00:00:00,2026-12-08T00:00:00,,
-flussvermessung,Flussvermessung,flussvermessung@bafu.admin.ch,flussvermessung@bafu.admin.ch,2026-11-24T00:00:00,2026-12-08T00:00:00,,
-hydrologische-messdaten-automatische-stationen,Hydrologische Messdaten – Automatische Stationen,abfragezentrale@bafu.admin.ch,abfragezentrale@bafu.admin.ch,2026-06-23T00:00:00,2026-12-08T00:00:00,,"abfluss,hydrologie,wasserstand,wassertemperatur"
-nis-umfrage,NIS-Umfrage,info@bafu.admin.ch,info@bafu.admin.ch,2026-11-24T00:00:00,2026-12-08T00:00:00,,
-nawa-trend-nationale-beobachtung-oberflachengewasserqualitat-messdaten,"NAWA TREND – Nationale Beobachtung Oberflächengewässerqualität, Messdaten",nawa@bafu.admin.ch,nawa@bafu.admin.ch,2026-06-23T00:00:00,2026-12-08T00:00:00,,"gewasserqualitat,mikroverunreinigungen,nawa,oberflachengewasser,wasserchemie"
-okoinventardatenbank-bafu-20xy,Ökoinventardatenbank BAFU:20XY,info@bafu.admin.ch,info@bafu.admin.ch,2026-11-24T00:00:00,2026-12-08T00:00:00,,
-waldbrandgefahr,Waldbrandgefahr,info@bafu.admin.ch,info@bafu.admin.ch,2023-03-15T00:00:00,2026-12-08T11:14:24+00:00,,
+baumkronenbedeckung-in-siedlungsarealen-der-gemeinden,Baumkronenbedeckung in Siedlungsarealen der Gemeinden,data@bafu.admin.ch,data@bafu.admin.ch,2026-11-17T00:00:00,2026-12-09T00:00:00,,"anpassung-an-die-zunehmende-hitzebelastung,baumkronenbedeckung,gemeinden,gesundheitsschutz,indikator,klima,lidar,siedlungsraum,stadtbaume,umweltmonitoring"
+infotracer-gewasser-tracer-daten,InfoTracer – Gewässer-Tracer-Daten,info@bafu.admin.ch,info@bafu.admin.ch,2026-06-23T00:00:00,2026-12-09T00:00:00,,"gewasserschutz,tracer,wasserqualitat"
+larmbelastung-strassen-und-eisenbahnverkehr-sonbase-2021,Lärmbelastung Strassen- und Eisenbahnverkehr (sonBASE 2021),noise@bafu.admin.ch,noise@bafu.admin.ch,2026-11-27T00:00:00,2026-12-09T00:00:00,,
+flussvermessung,Flussvermessung,flussvermessung@bafu.admin.ch,flussvermessung@bafu.admin.ch,2026-11-24T00:00:00,2026-12-09T00:00:00,,
+hydrologische-messdaten-automatische-stationen,Hydrologische Messdaten – Automatische Stationen,abfragezentrale@bafu.admin.ch,abfragezentrale@bafu.admin.ch,2026-06-23T00:00:00,2026-12-09T00:00:00,,"abfluss,hydrologie,wasserstand,wassertemperatur"
+nis-umfrage,NIS-Umfrage,info@bafu.admin.ch,info@bafu.admin.ch,2026-11-24T00:00:00,2026-12-09T00:00:00,,
+nawa-trend-nationale-beobachtung-oberflachengewasserqualitat-messdaten,"NAWA TREND – Nationale Beobachtung Oberflächengewässerqualität, Messdaten",nawa@bafu.admin.ch,nawa@bafu.admin.ch,2026-06-23T00:00:00,2026-12-09T00:00:00,,"gewasserqualitat,mikroverunreinigungen,nawa,oberflachengewasser,wasserchemie"
+okoinventardatenbank-bafu-20xy,Ökoinventardatenbank BAFU:20XY,info@bafu.admin.ch,info@bafu.admin.ch,2026-11-24T00:00:00,2026-12-09T00:00:00,,
+waldbrandgefahr,Waldbrandgefahr,info@bafu.admin.ch,info@bafu.admin.ch,2023-03-15T00:00:00,2026-12-09T11:14:14+00:00,,
 waldbrandpraventionsmassnahmen,Waldbrandpräventionsmassnahmen,info@bafu.admin.ch,info@bafu.admin.ch,2023-03-15T00:00:00,2026-12-04T11:14:12+00:00,,
 invasive-gebietsfremde-pflanzen-potentialkarte-balfours-springkraut,Invasive gebietsfremde Pflanzen - Potentialkarte Balfours Springkraut,altlasten@bafu.admin.ch,altlasten@bafu.admin.ch,,2015-04-02T00:00:00,,"umwelt,bgdi-bundesgeodaten-infrastruktur"
 invasive-gebietsfremde-pflanzen-potentialkarte-kaukasus-fettkraut,Invasive gebietsfremde Pflanzen - Potentialkarte Kaukasus-Fettkraut,altlasten@bafu.admin.ch,altlasten@bafu.admin.ch,,2015-04-02T00:00:00,,"umwelt,bgdi-bundesgeodaten-infrastruktur"
